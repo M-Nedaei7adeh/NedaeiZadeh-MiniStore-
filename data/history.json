@@ -1,0 +1,29 @@
+[
+    {
+        "customer": "mohammad",
+        "items": [
+            {
+                "name": "pc",
+                "quantity": 1,
+                "price": 1220000.0
+            }
+        ],
+        "total": 1220000.0
+    },
+    {
+        "customer": "ali",
+        "items": [],
+        "total": 0
+    },
+    {
+        "customer": "negar",
+        "items": [
+            {
+                "name": "pc",
+                "quantity": 1,
+                "price": 1220000.0
+            }
+        ],
+        "total": 1220000.0
+    }
+]
